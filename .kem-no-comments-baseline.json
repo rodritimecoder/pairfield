@@ -1,0 +1,21 @@
+{
+  "counts": {
+    ".github/workflows/release.yml": 4,
+    "examples/measure.rs": 25,
+    "research/verify_itd_and_reflections.rs": 17,
+    "research/verify_metrics.rs": 14,
+    "src/dsp/cross.rs": 1,
+    "src/dsp/mod.rs": 33,
+    "src/dsp/rms.rs": 10,
+    "src/dsp/room.rs": 17,
+    "src/dsp/shelf.rs": 9,
+    "src/dsp/thiran.rs": 16,
+    "src/editor.rs": 13,
+    "src/lib.rs": 8,
+    "src/params.rs": 6,
+    "target/debug/build/unicode-general-category-12148fdca43f4f45/out/category.rs": 163,
+    "target/release/build/unicode-general-category-e9fcbde9c030098a/out/category.rs": 163,
+    "tests/dsp.rs": 16
+  },
+  "total": 515
+}
